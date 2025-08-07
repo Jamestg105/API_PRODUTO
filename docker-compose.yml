@@ -1,0 +1,10 @@
+version: "3"
+services:
+  db:
+    image: postgres:11-alpine
+    environment:
+      POSTGRES_PASSWORD: produto
+      POSTGRES_USER: debian
+      POSTGRES_DB: produto
+    ports:
+      - "5432:5432"
